@@ -64,11 +64,8 @@ export default function Calculator() {
 
   const handleEquals = () => {
     try {
-      // Replace % with /100 for percentage calculation
-      let evalExpression = expression.replace(/%/g, '/100');
-      
-      // Evaluate the expression
-      const calculatedResult = eval(evalExpression);
+      // Evaluate the expression (% is modulo in JavaScript)
+      const calculatedResult = eval(expression);
       const resultString = calculatedResult.toString();
       
       setResult(resultString);
